@@ -1,0 +1,9 @@
+Chip buildout dataset year after year + cost, volume; https://epoch.ai/data/ai-chip-sales?view=graph&tab=h100_equivalents
+
+Data centres with address (including american state location) but not when build https://epoch.ai/data?topic=impacts
+
+Data centres with state and yearly https://cleanview.co/data-centers/texas 
+
+Ideally to have a last dataset on the cost of buildout  cleanview virginia sample does!
+
+Because clean view gives virginia data, that's what we use
